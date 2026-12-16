@@ -1,0 +1,8 @@
+[out:json][timeout:300];
+area["ISO3166-2"="IN-KL"]->.k;
+(
+  nwr(area.k)["amenity"~"^(pharmacy|clinic|hospital|doctors|dentist)$"];
+  nwr(area.k)["healthcare"];
+  nwr(area.k)["shop"~"^(chemist|herbalist|medical_supply)$"];
+);
+out center tags;
