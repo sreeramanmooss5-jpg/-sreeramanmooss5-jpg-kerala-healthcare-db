@@ -29,7 +29,7 @@ for d in sorted(byd):
     ws0.append([d] + vals); tot = [a+b for a, b in zip(tot, vals)]
     sheet(wb.create_sheet(d[:31]), rr)
 ws0.append(["TOTAL"] + tot)
-g = con.execute("SELECT name, establishment_type, medical_system, district, municipality_or_panchayath, phone, beds, source_url, confidence, verification_status FROM CLINICS_AND_HOSPITALS WHERE establishment_type LIKE 'GOVERNMENT%' AND (establishment_type LIKE '%ISM%' OR medical_system LIKE '%AYUR%') ORDER BY district, establishment_type, name").fetchall()
+g = con.execute("SELECT name, establishment_type, medical_system, district, municipality_or_panchayath, phone, beds, source_url, confidence, verification_status FROM CLINICS_AND_HOSPITALS WHERE verification_status LIKE '%matched official DMO(ISM) list%' OR (establishment_type LIKE 'GOVERNMENT%' AND (establishment_type LIKE '%ISM%' OR medical_system LIKE '%AYUR%')) ORDER BY district, establishment_type, name").fetchall()
 wg = wb.create_sheet("Govt Ayurveda-ISM (official)", 1)
 wg.append(["Name","Type","Medical system","District","LSG / block","Official phone","Beds","Source","Confidence","Verification note"])
 for c in wg[1]: c.font = Font(bold=True, color="FFFFFF"); c.fill = hdr_fill
