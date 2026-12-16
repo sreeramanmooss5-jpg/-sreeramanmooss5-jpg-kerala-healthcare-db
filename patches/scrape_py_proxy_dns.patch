@@ -1,0 +1,16 @@
+--- google-maps-scraper-kit-master/scripts/scrape.py	2026-12-04 15:20:21.000000000 +0000
++++ google-maps-scraper-kit-master/scripts/scrape.py	2026-12-16 02:49:47.926253828 +0000
+@@ -496,6 +496,13 @@
+     try:
+         infos = socket.getaddrinfo(host, None)
+     except (OSError, UnicodeError):
++        # Local patch: in a sandbox where only the proxy can resolve names, a lookup here always
++        # fails. Behind a proxy, let it resolve ordinary public-looking names; IP literals never
++        # reach this branch (they resolve without DNS), and local-only names stay refused.
++        h = (host or "").lower().rstrip(".")
++        if _PROXIED and "." in h and not h.endswith(
++                (".localhost", ".local", ".internal", ".lan", ".home", ".arpa")):
++            return True
+         return False
+     return bool(infos) and all(_is_public_ip(i[4][0]) for i in infos)
+ 

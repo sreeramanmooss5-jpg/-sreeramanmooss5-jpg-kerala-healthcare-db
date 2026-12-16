@@ -1,0 +1,17 @@
+# Scraped data and generated outputs hold business/professional contact details: never commit them.
+raw/
+db/
+deliverables/
+logs/
+*.sqlite
+*.csv
+*.xlsx
+*.zip
+sources/*.html
+sources/*.geojson
+sources/geocode_cache.json
+sources/govt/
+checkpoints/build_stats.json
+checkpoints/metrics.json
+checkpoints/govt_ism_institutions.json
+checkpoints/govt_dhs_modern_institutions.json

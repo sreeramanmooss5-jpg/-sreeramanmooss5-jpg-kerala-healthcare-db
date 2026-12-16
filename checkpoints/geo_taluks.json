@@ -1,0 +1,782 @@
+[
+ {
+  "district": "Thiruvananthapuram",
+  "taluk": "Neyyattinkara",
+  "hq": "Neyyattinkara",
+  "villages": "21",
+  "rto": "KL-19, KL-20",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 8.385843,
+  "lon": 77.0650429
+ },
+ {
+  "district": "Thiruvananthapuram",
+  "taluk": "Kattakkada",
+  "hq": "Kattakkada",
+  "villages": "13",
+  "rto": "KL-74",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 8.5542509,
+  "lon": 77.1855445
+ },
+ {
+  "district": "Thiruvananthapuram",
+  "taluk": "Nedumangad",
+  "hq": "Nedumangad",
+  "villages": "25",
+  "rto": "KL-21",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 8.6970387,
+  "lon": 77.0424541
+ },
+ {
+  "district": "Thiruvananthapuram",
+  "taluk": "Thiruvananthapuram",
+  "hq": "Thiruvananthapuram",
+  "villages": "31",
+  "rto": "KL-01, KL-15, KL-22",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 8.4882267,
+  "lon": 76.947551
+ },
+ {
+  "district": "Thiruvananthapuram",
+  "taluk": "Chirayinkeezhu",
+  "hq": "Attingal",
+  "villages": "17",
+  "rto": "KL-16",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 8.6985965,
+  "lon": 76.8134401
+ },
+ {
+  "district": "Thiruvananthapuram",
+  "taluk": "Varkala",
+  "hq": "Varkala",
+  "villages": "12",
+  "rto": "KL-81",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 8.7340434,
+  "lon": 76.7252855
+ },
+ {
+  "district": "Kollam",
+  "taluk": "Kollam",
+  "hq": "Kollam",
+  "villages": "31",
+  "rto": "KL-02",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 8.8870533,
+  "lon": 76.5906696
+ },
+ {
+  "district": "Kollam",
+  "taluk": "Kunnathoor",
+  "hq": "Sasthamcotta",
+  "villages": "7",
+  "rto": "KL-61",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.0506075,
+  "lon": 76.6277467
+ },
+ {
+  "district": "Kollam",
+  "taluk": "Karunagappally",
+  "hq": "Karunagappally",
+  "villages": "17",
+  "rto": "KL-23",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.0341924,
+  "lon": 76.5367765
+ },
+ {
+  "district": "Kollam",
+  "taluk": "Kottarakkara",
+  "hq": "Kottarakkara",
+  "villages": "27",
+  "rto": "KL-24, KL-82",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.0054869,
+  "lon": 76.7831987
+ },
+ {
+  "district": "Kollam",
+  "taluk": "Punalur",
+  "hq": "Punalur",
+  "villages": "15",
+  "rto": "KL-25",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.0174612,
+  "lon": 76.9264764
+ },
+ {
+  "district": "Kollam",
+  "taluk": "Pathanapuram",
+  "hq": "Pathanapuram",
+  "villages": "8",
+  "rto": "KL-80",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.0926952,
+  "lon": 76.8562962
+ },
+ {
+  "district": "Pathanamthitta",
+  "taluk": "Adoor",
+  "hq": "Adoor",
+  "villages": "14",
+  "rto": "KL-26",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.1581862,
+  "lon": 76.7732614
+ },
+ {
+  "district": "Pathanamthitta",
+  "taluk": "Konni",
+  "hq": "Konni",
+  "villages": "14",
+  "rto": "KL-83",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.2266942,
+  "lon": 76.8499466
+ },
+ {
+  "district": "Pathanamthitta",
+  "taluk": "Kozhencherry",
+  "hq": "Pathanamthitta",
+  "villages": "11",
+  "rto": "KL-03",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.2655337,
+  "lon": 76.7871514
+ },
+ {
+  "district": "Pathanamthitta",
+  "taluk": "Ranni",
+  "hq": "Ranni",
+  "villages": "10",
+  "rto": "KL-62",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.3852605,
+  "lon": 76.7848789
+ },
+ {
+  "district": "Pathanamthitta",
+  "taluk": "Mallappally",
+  "hq": "Mallappally",
+  "villages": "9",
+  "rto": "KL-28",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.4459505,
+  "lon": 76.655344
+ },
+ {
+  "district": "Pathanamthitta",
+  "taluk": "Thiruvalla",
+  "hq": "Thiruvalla",
+  "villages": "12",
+  "rto": "KL-27",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.3867448,
+  "lon": 76.5762652
+ },
+ {
+  "district": "Alappuzha",
+  "taluk": "Chenganoor",
+  "hq": "Chenganoor",
+  "villages": "11",
+  "rto": "KL-30",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.3248664,
+  "lon": 76.6120522
+ },
+ {
+  "district": "Alappuzha",
+  "taluk": "Mavelikkara",
+  "hq": "Mavelikkara",
+  "villages": "15",
+  "rto": "KL-31",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.2504893,
+  "lon": 76.5402433
+ },
+ {
+  "district": "Alappuzha",
+  "taluk": "Karthikappally",
+  "hq": "Haripad",
+  "villages": "18",
+  "rto": "KL-29",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.2777001,
+  "lon": 76.4631904
+ },
+ {
+  "district": "Alappuzha",
+  "taluk": "Kuttanad",
+  "hq": "Mankombu",
+  "villages": "14",
+  "rto": "KL-66",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.4591343,
+  "lon": 76.4447893
+ },
+ {
+  "district": "Alappuzha",
+  "taluk": "Ambalappuzha",
+  "hq": "Alappuzha",
+  "villages": "13",
+  "rto": "KL-04",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.4846528,
+  "lon": 76.3223403
+ },
+ {
+  "district": "Alappuzha",
+  "taluk": "Cherthala",
+  "hq": "Cherthala",
+  "villages": "20",
+  "rto": "KL-32",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.6912036,
+  "lon": 76.3257168
+ },
+ {
+  "district": "Kottayam",
+  "taluk": "Changanasserry",
+  "hq": "Changanasserry",
+  "villages": "15",
+  "rto": "KL-33",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.4407078,
+  "lon": 76.5513119
+ },
+ {
+  "district": "Kottayam",
+  "taluk": "Kottayam",
+  "hq": "Kottayam",
+  "villages": "26",
+  "rto": "KL-05",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.591564,
+  "lon": 76.5221599
+ },
+ {
+  "district": "Kottayam",
+  "taluk": "Vaikom",
+  "hq": "Vaikom",
+  "villages": "18",
+  "rto": "KL-36, KL-67",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.7497841,
+  "lon": 76.3926003
+ },
+ {
+  "district": "Kottayam",
+  "taluk": "Meenachil",
+  "hq": "Palai",
+  "villages": "28",
+  "rto": "KL-35, KL-67",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.7107772,
+  "lon": 76.6810891
+ },
+ {
+  "district": "Kottayam",
+  "taluk": "Kanjirappally",
+  "hq": "Kanjirappally",
+  "villages": "13",
+  "rto": "KL-34",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.5583077,
+  "lon": 76.791361
+ },
+ {
+  "district": "Idukki",
+  "taluk": "Peermade",
+  "hq": "Peermade",
+  "villages": "10",
+  "rto": "KL-37",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.5720149,
+  "lon": 76.9958988
+ },
+ {
+  "district": "Idukki",
+  "taluk": "Udumbanchola",
+  "hq": "Nedumkandam",
+  "villages": "18",
+  "rto": "KL-69",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.8412988,
+  "lon": 77.1530497
+ },
+ {
+  "district": "Idukki",
+  "taluk": "Idukki",
+  "hq": "Painavu",
+  "villages": "9",
+  "rto": "KL-06",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.8540061,
+  "lon": 76.9446486
+ },
+ {
+  "district": "Idukki",
+  "taluk": "Thodupuzha",
+  "hq": "Thodupuzha",
+  "villages": "17",
+  "rto": "KL-38",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.8976798,
+  "lon": 76.7134225
+ },
+ {
+  "district": "Idukki",
+  "taluk": "Devikulam",
+  "hq": "Devikulam",
+  "villages": "13",
+  "rto": "KL-68",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.0656229,
+  "lon": 77.107671
+ },
+ {
+  "district": "Ernakulam",
+  "taluk": "Kothamangalam",
+  "hq": "Kothamangalam",
+  "villages": "12",
+  "rto": "KL-44",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.1332804,
+  "lon": 76.7361221
+ },
+ {
+  "district": "Ernakulam",
+  "taluk": "Muvattupuzha",
+  "hq": "Muvattupuzha",
+  "villages": "18",
+  "rto": "KL-17",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.9831493,
+  "lon": 76.5781613
+ },
+ {
+  "district": "Ernakulam",
+  "taluk": "Kunnathunad",
+  "hq": "Perumbavoor",
+  "villages": "23",
+  "rto": "KL-40, KL-17",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.1147548,
+  "lon": 76.4778152
+ },
+ {
+  "district": "Ernakulam",
+  "taluk": "Kanayannur",
+  "hq": "Eranakulam",
+  "villages": "20",
+  "rto": "KL-07, KL-39",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.9842695,
+  "lon": 76.2790027
+ },
+ {
+  "district": "Ernakulam",
+  "taluk": "Kochi",
+  "hq": "Fort Kochi",
+  "villages": "15",
+  "rto": "KL-43, KL-42",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 9.967569,
+  "lon": 76.2421901
+ },
+ {
+  "district": "Ernakulam",
+  "taluk": "North Paravur",
+  "hq": "North Paravur",
+  "villages": "13",
+  "rto": "KL-42",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.1484083,
+  "lon": 76.2249185
+ },
+ {
+  "district": "Ernakulam",
+  "taluk": "Aluva",
+  "hq": "Aluva",
+  "villages": "16",
+  "rto": "KL-41, KL-63",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.1077682,
+  "lon": 76.3568532
+ },
+ {
+  "district": "Thrissur",
+  "taluk": "Chalakudy",
+  "hq": "Chalakudy",
+  "villages": "31",
+  "rto": "KL-64, KL-45",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.3041869,
+  "lon": 76.3371037
+ },
+ {
+  "district": "Thrissur",
+  "taluk": "Mukundapuram",
+  "hq": "Irinjalakuda",
+  "villages": "29",
+  "rto": "KL-45",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.3406466,
+  "lon": 76.2807861
+ },
+ {
+  "district": "Thrissur",
+  "taluk": "Kodungallur",
+  "hq": "Kodungallur",
+  "villages": "12",
+  "rto": "KL-47",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.2276837,
+  "lon": 76.1971531
+ },
+ {
+  "district": "Thrissur",
+  "taluk": "Thrissur",
+  "hq": "Thrissur",
+  "villages": "41",
+  "rto": "KL-08",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.5256369,
+  "lon": 76.214509
+ },
+ {
+  "district": "Thrissur",
+  "taluk": "Chavakkad",
+  "hq": "Chavakkad",
+  "villages": "17",
+  "rto": "KL-46, KL-75",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.5243344,
+  "lon": 76.0799391
+ },
+ {
+  "district": "Thrissur",
+  "taluk": "Kunnamkulam",
+  "hq": "Kunnamkulam",
+  "villages": "14",
+  "rto": "KL-46, KL-48",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.6548692,
+  "lon": 76.0958782
+ },
+ {
+  "district": "Thrissur",
+  "taluk": "Thalapilly",
+  "hq": "Wadakkancheri",
+  "villages": "22",
+  "rto": "KL-48",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.5486195,
+  "lon": 76.2624668
+ },
+ {
+  "district": "Palakkad",
+  "taluk": "Alathoor",
+  "hq": "Alathoor",
+  "villages": "30",
+  "rto": "KL-49",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.6521264,
+  "lon": 76.5341859
+ },
+ {
+  "district": "Palakkad",
+  "taluk": "Chittur",
+  "hq": "Chittur",
+  "villages": "30",
+  "rto": "KL-70",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.5773214,
+  "lon": 76.6957249
+ },
+ {
+  "district": "Palakkad",
+  "taluk": "Palakkad",
+  "hq": "Palakkad",
+  "villages": "30",
+  "rto": "KL-09",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.7681928,
+  "lon": 76.6521319
+ },
+ {
+  "district": "Palakkad",
+  "taluk": "Pattambi",
+  "hq": "Pattambi",
+  "villages": "18",
+  "rto": "KL-52",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.8048616,
+  "lon": 76.1780161
+ },
+ {
+  "district": "Palakkad",
+  "taluk": "Ottappalam",
+  "hq": "Ottappalam",
+  "villages": "41",
+  "rto": "KL-51",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.7732226,
+  "lon": 76.3772453
+ },
+ {
+  "district": "Palakkad",
+  "taluk": "Mannarkkad",
+  "hq": "Mannarkkad",
+  "villages": "19",
+  "rto": "KL-50",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.9928999,
+  "lon": 76.45686
+ },
+ {
+  "district": "Palakkad",
+  "taluk": "Attappady",
+  "hq": "Agali",
+  "villages": "6",
+  "rto": "KL-50",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.1057095,
+  "lon": 76.6547629
+ },
+ {
+  "district": "Malappuram",
+  "taluk": "Perinthalmanna",
+  "hq": "Perinthalmanna",
+  "villages": "24",
+  "rto": "KL-53",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.990946,
+  "lon": 76.2299237
+ },
+ {
+  "district": "Malappuram",
+  "taluk": "Nilambur",
+  "hq": "Nilambur",
+  "villages": "19",
+  "rto": "KL-71",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.2865083,
+  "lon": 76.2407387
+ },
+ {
+  "district": "Malappuram",
+  "taluk": "Eranad",
+  "hq": "Manjeri",
+  "villages": "23",
+  "rto": "KL-10",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.1202289,
+  "lon": 76.1198109
+ },
+ {
+  "district": "Malappuram",
+  "taluk": "Kondotty",
+  "hq": "Kondotty",
+  "villages": "12",
+  "rto": "KL-84",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.1457203,
+  "lon": 75.9643753
+ },
+ {
+  "district": "Malappuram",
+  "taluk": "Ponnani",
+  "hq": "Ponnani",
+  "villages": "11",
+  "rto": "KL-54",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.7800691,
+  "lon": 75.9189338
+ },
+ {
+  "district": "Malappuram",
+  "taluk": "Tirur",
+  "hq": "Tirur",
+  "villages": "30",
+  "rto": "KL-55",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 10.9166828,
+  "lon": 75.923986
+ },
+ {
+  "district": "Malappuram",
+  "taluk": "Tirurangadi",
+  "hq": "Tirurangadi",
+  "villages": "17",
+  "rto": "KL-65",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.0422281,
+  "lon": 75.9279305
+ },
+ {
+  "district": "Kozhikode",
+  "taluk": "Kozhikode",
+  "hq": "Kozhikode",
+  "villages": "25",
+  "rto": "KL-11, KL-76, KL-85",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.2450558,
+  "lon": 75.7754716
+ },
+ {
+  "district": "Kozhikode",
+  "taluk": "Thamarassery",
+  "hq": "Thamarassery",
+  "villages": "20",
+  "rto": "KL-57, KL-76",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.4183747,
+  "lon": 76.0190597
+ },
+ {
+  "district": "Kozhikode",
+  "taluk": "Koyilandy",
+  "hq": "Koyilandy",
+  "villages": "34",
+  "rto": "KL-56, KL-77",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.4383564,
+  "lon": 75.696891
+ },
+ {
+  "district": "Kozhikode",
+  "taluk": "Vatakara",
+  "hq": "Vatakara",
+  "villages": "28",
+  "rto": "KL-18, KL-77",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.5926887,
+  "lon": 75.5963417
+ },
+ {
+  "district": "Wayanad",
+  "taluk": "Vythiri",
+  "hq": "Kalpetta",
+  "villages": "18",
+  "rto": "KL-12",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.610278,
+  "lon": 76.08281
+ },
+ {
+  "district": "Wayanad",
+  "taluk": "Sulthan Bathery",
+  "hq": "Sulthan Bathery",
+  "villages": "15",
+  "rto": "KL-73",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.7263962,
+  "lon": 76.3279924
+ },
+ {
+  "district": "Wayanad",
+  "taluk": "Mananthavady",
+  "hq": "Mananthavady",
+  "villages": "16",
+  "rto": "KL-72",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.8298756,
+  "lon": 75.9418934
+ },
+ {
+  "district": "Kannur",
+  "taluk": "Thalassery",
+  "hq": "Thalassery",
+  "villages": "34",
+  "rto": "KL-58",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.7538929,
+  "lon": 75.4923063
+ },
+ {
+  "district": "Kannur",
+  "taluk": "Iritty",
+  "hq": "Iritty",
+  "villages": "20",
+  "rto": "KL-78",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.9773119,
+  "lon": 75.7231637
+ },
+ {
+  "district": "Kannur",
+  "taluk": "Kannur",
+  "hq": "Kannur",
+  "villages": "28",
+  "rto": "KL-13",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 11.8763836,
+  "lon": 75.3737973
+ },
+ {
+  "district": "Kannur",
+  "taluk": "Taliparamba",
+  "hq": "Taliparamba",
+  "villages": "28",
+  "rto": "KL-59",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 12.0994756,
+  "lon": 75.4705736
+ },
+ {
+  "district": "Kannur",
+  "taluk": "Payyanur",
+  "hq": "Payyanur",
+  "villages": "22",
+  "rto": "KL-86",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 12.0918925,
+  "lon": 75.1951763
+ },
+ {
+  "district": "Kasaragod",
+  "taluk": "Hosdurg",
+  "hq": "Kanhangad",
+  "villages": "31",
+  "rto": "KL-60",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 12.3135605,
+  "lon": 75.092463
+ },
+ {
+  "district": "Kasaragod",
+  "taluk": "Vellarikund",
+  "hq": "Vellarikund",
+  "villages": "15",
+  "rto": "KL-79",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 12.3668535,
+  "lon": 75.2854621
+ },
+ {
+  "district": "Kasaragod",
+  "taluk": "Kasaragod",
+  "hq": "Kasaragod",
+  "villages": "34",
+  "rto": "KL-14",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 12.5035577,
+  "lon": 74.9907022
+ },
+ {
+  "district": "Kasaragod",
+  "taluk": "Manjeshwaram",
+  "hq": "Uppala",
+  "villages": "48",
+  "rto": "KL-14",
+  "source": "https://en.wikipedia.org/wiki/List_of_taluks_of_Kerala",
+  "lat": 12.6852137,
+  "lon": 74.9056163
+ }
+]
