@@ -1,6 +1,6 @@
 #!/bin/bash
 # Rebuild every deliverable from the raw data collected so far (safe to run any time).
-set -e; cd /home/user/kerala-healthcare-db
+set -eo pipefail; cd /home/user/kerala-healthcare-db
 python3 -I scripts/build.py | tail -1
 python3 -I scripts/export_excel.py
 python3 -I scripts/report.py

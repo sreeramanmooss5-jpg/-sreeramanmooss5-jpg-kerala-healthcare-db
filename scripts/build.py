@@ -164,10 +164,15 @@ con = sqlite3.connect(dbf); con.executescript(open(f"{P}/scripts/schema.sql").re
 stats = collections.Counter(); seen = {}; rows = []; search_log = collections.defaultdict(lambda: [0, 0, 0])
 sources = []
 for f in sorted(glob.glob(f"{P}/raw/maps/d*.csv")):
-    sid = "SRC-GMAPS-" + os.path.basename(f)[:3].upper()
-    dname = os.path.basename(f)[4:-4].replace("_", " ").title()
+    stem = os.path.basename(f)[:-4]
+    sid = "SRC-GMAPS-" + stem.upper()
+    code, _, rest = stem.partition("_")
+    dname = rest.replace("_retry", "").replace("_", " ").title()
+    method = (f"Grid search (4x4 tiles, deep-scan, depth 6), 6 Ayurveda terms (EN+ML), district {dname}"
+              + (" - retry of failed tiles" if stem.endswith("_retry") else "")) if code.startswith("dg") \
+        else f"Taluk-HQ-centred searches, 13 terms (EN+ML), depth 2, district {dname}"
     sources.append((sid, os.path.basename(f), "Google Maps business listings (local scraper kit, public listing data)",
-                    f"Taluk-HQ-centred searches, 13 terms (EN+ML), depth 2, district {dname}",
+                    method,
                     datetime.date.fromtimestamp(os.path.getmtime(f)).isoformat(), TODAY, "LOW-MEDIUM (commercial listing; self-reported by businesses)", "ACCESSIBLE", ""))
     for r in csv.DictReader(open(f, encoding="utf-8-sig")):
         stats["raw_rows"] += 1
