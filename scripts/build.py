@@ -297,13 +297,28 @@ gov = json.load(open(gov_f)) if os.path.exists(gov_f) else []
 def gkey(n):
     n = n.lower().replace("govt.", "government").replace("govt", "government")
     return re.sub(r"[^a-z]", "", n)
-maps_est = con.execute("SELECT establishment_id, name, district FROM CLINICS_AND_HOSPITALS").fetchall()
+# match only against Google Maps listings, never against the DHS modern-medicine list rows
+maps_est = con.execute("SELECT establishment_id, name, district FROM CLINICS_AND_HOSPITALS WHERE source_id LIKE 'SRC-GMAPS-%'").fetchall()
+GENERIC = re.compile(r"government|govt|ayurved[a-z]*|ayurvedic|dispensary|hospital|homoeo[a-z]*|siddha|unani|naturopathy|yoga|ism|district|taluk|"
+                     r"panchakarma|centre|center|clinic|aushadhalaya|vaidyasala|nrhm|nhm|nam|special|speciality|unit|research|institute|the|of|and")
+def placekey(n): return re.sub(r"[^a-z]", "", GENERIC.sub(" ", n.lower()))
+# one-to-one: candidate pairs need a similar full name AND a matching place part; best pairs assigned first
+cand = []
 for gi, g in enumerate(gov):
-    best, score = None, 0
+    pg = placekey(g["name"])
     for eid, n, d in maps_est:
-        if d != g["district"]: continue
+        if d != g["district"] or not pg: continue
         sc = difflib.SequenceMatcher(None, gkey(g["name"]), gkey(n)).ratio()
-        if sc > score: best, score = eid, sc
+        if sc < 0.85: continue
+        pn = placekey(n)
+        if pn and (pg in pn or pn in pg or difflib.SequenceMatcher(None, pg, pn).ratio() >= 0.9):
+            cand.append((sc, gi, eid))
+assign, used = {}, set()
+for sc, gi, eid in sorted(cand, reverse=True):
+    if gi in assign or eid in used: continue
+    assign[gi] = (eid, sc); used.add(eid)
+for gi, g in enumerate(gov):
+    best, score = assign.get(gi, (None, 0))
     matched = score >= 0.85
     if matched:
         con.execute("UPDATE CLINICS_AND_HOSPITALS SET confidence='HIGH', ownership_type='GOVERNMENT', verification_status=verification_status||'; matched official DMO(ISM) list', verification_date=? WHERE establishment_id=?", (TODAY, best))
