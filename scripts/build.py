@@ -312,6 +312,27 @@ for gi, g in enumerate(gov):
         stats["govt_official_unmatched_added"] += 1
 con.commit()
 
+# ---------- official DHS modern-medicine institution list (2014) ----------
+dhs_f = f"{P}/checkpoints/govt_dhs_modern_institutions.json"
+dhs = json.load(open(dhs_f)) if os.path.exists(dhs_f) else []
+DHS_TYPE = {"GEN H": "General Hospital", "DH": "District Hospital", "DMH": "District Mental Health/Hospital", "SPECIALITY": "Speciality Hospital",
+            "THQH": "Taluk Headquarters Hospital", "TH": "Taluk Hospital", "CHC": "Community Health Centre", "24X7 PHC": "24x7 Primary Health Centre",
+            "PHC": "Primary Health Centre", "DTBC": "District TB Centre", "TBC": "TB Centre", "TBCLINIC": "TB Clinic", "MMU": "Mobile Medical Unit",
+            "MOB": "Mobile Unit", "GD": "Government Dispensary", "GH": "Government Hospital (other)"}
+for gi, g in enumerate(dhs):
+    ayur = bool(re.search(r"ayur", g["name"], re.I))
+    ins("CLINICS_AND_HOSPITALS", {"establishment_id": rid("DHS", g["district"] + g["name"] + str(gi)), "name": g["name"],
+        "establishment_type": "GOVERNMENT " + DHS_TYPE.get(g["type_code"], g["type_code"]) + " (DHS official list 2014)",
+        "medical_system": "AYURVEDA (per institution name)" if ayur else "ALLOPATHY / MODERN MEDICINE (per DHS list)",
+        "pure_or_integrated": "UNKNOWN", "ownership_type": "GOVERNMENT", "beds": str(g["sanctioned_beds"]) + " sanctioned (2014)",
+        "municipality_or_panchayath": g["lsg_or_block"] if g["type_code"] not in ("CHC", "24X7 PHC", "PHC") else "",
+        "district": g["district"], "phone": g["phone_official"], "source_url": "https://wiki.openstreetmap.org/w/images/c/ca/Kerala_Govt_Health_Facilities.pdf",
+        "source_id": "SRC-OSM-HEALTH-PDF", "confidence": "MEDIUM",
+        "verification_status": "OFFICIAL LIST DATED 2014 (p." + str(g["pdf_page"]) + "); current operating status not verified; district basis: " + g["district_basis"],
+        "verification_date": TODAY})
+    stats["dhs_2014_institutions_added"] += 1
+con.commit()
+
 for (d, term), (disc, added, _) in search_log.items():
     con.execute("INSERT INTO SEARCH_LOG (district,locality,search_term,source,date_searched,results_discovered,records_added,records_requiring_verification,coverage_gaps) VALUES (?,?,?,?,?,?,?,?,?)",
                 (d, "all taluk HQs of district", term, "Google Maps", TODAY, disc, added, added, "village/panchayath-level searches not yet run"))

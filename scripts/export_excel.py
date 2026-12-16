@@ -55,10 +55,12 @@ m = {
  "13. Wholesalers (category says wholesaler)": one("SELECT COUNT(*) FROM DISTRIBUTORS WHERE distribution_category LIKE '%holesal%'"),
  "14. Manufacturers": one("SELECT COUNT(*) FROM MEDICINE_MANUFACTURERS"),
  "15. Integrated healthcare establishments (evidenced)": one("SELECT COUNT(*) FROM CLINICS_AND_HOSPITALS WHERE pure_or_integrated='INTEGRATED'"),
+ "Govt ISM institutions from official DMO(ISM) lists (Kannur only so far)": one("SELECT COUNT(*) FROM CLINICS_AND_HOSPITALS WHERE establishment_type LIKE 'GOVERNMENT ISM%'"),
+ "Govt modern-medicine institutions, DHS official list dated 2014": one("SELECT COUNT(*) FROM CLINICS_AND_HOSPITALS WHERE establishment_type LIKE '%DHS official list 2014%'"),
  "Unique records (all types)": one("SELECT COUNT(*) FROM ESTABLISHMENTS_RAW"),
  "Records MEDIUM confidence (website corroborated)": one("SELECT COUNT(*) FROM ESTABLISHMENTS_RAW WHERE confidence='MEDIUM'"),
  "Records LOW confidence (single listing)": one("SELECT COUNT(*) FROM ESTABLISHMENTS_RAW WHERE confidence='LOW'"),
- "Records HIGH confidence (official register)": 0,
+ "Records HIGH confidence (official list, current)": one("SELECT COUNT(*) FROM CLINICS_AND_HOSPITALS WHERE confidence='HIGH'"),
  "Districts with Maps collection complete": f"{len(done)} / 14",
 }
 dash = [(k, v) for k, v in m.items()]
